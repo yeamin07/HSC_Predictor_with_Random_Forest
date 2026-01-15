@@ -95,4 +95,4 @@ print(f"R2 Score: {r2:.4f}")
 with open("student_rf_pipeline.pkl", "wb") as f:
     pickle.dump(rf_pipeline, f)
 
-print("✅ Random Forest pipeline saved as student_rf_pipeline.pkl")
+print("✅ Random Forest Pipeline saved as student_rf_pipeline.pkl")
